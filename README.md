@@ -8,13 +8,26 @@ This was originally an entry for [js13kGames](http://js13kgames.com) 2013, but h
 
 ## Controls
 
-**Mode Select:** Menu -> MODE button (1 Player / 2 Players)\
-**P1 Move:** WASD (or Arrows in 1P mode)\
-**P1 Aim/Fire:** Mouse\
-**P2 Move (2P mode):** IJKL\
-**P2 Aim/Fire (2P mode):** Arrow Keys\
-**Pause:** P/Esc\
-**Mute:** M
+## Controls
+
+### Mode Selection
+
+- **MODE button** – Toggle between 1 Player and 2 Players
+
+### Player 1
+
+- **Move** – `WASD` (or `Arrow Keys` in 1P mode)
+- **Aim / Fire** – `Mouse`
+
+### Player 2 (2P mode only)
+
+- **Move** – `IJKL`
+- **Aim / Fire** – `Arrow Keys`
+
+### System
+
+- **Pause** – `P` or `Esc`
+- **Mute** – `M`
 
 ## Credits
 
